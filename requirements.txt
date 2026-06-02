@@ -1,0 +1,12 @@
+# DecodeLabs Industrial Training - Project 1: Rule-Based AI Chatbot
+# ------------------------------------------------------------------
+# This project is built using 100% pure Python standard libraries.
+# No external library dependencies are required!
+#
+# Technical Highlights:
+# - Extremely lightweight and memory-efficient
+# - Zero network overhead or reliance on external APIs
+# - Fully deterministic execution with complete auditability
+#
+# Recommended Python Version:
+# Python 3.8 or higher is recommended for full typing support.
